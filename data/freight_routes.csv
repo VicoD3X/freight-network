@@ -1,0 +1,37 @@
+origin,destination,origin_country,destination_country,region,flights_per_week,cargo_tons,avg_delay_minutes,distance_km
+CDG,FRA,France,Germany,Europe,18,420,12,450
+CDG,AMS,France,Netherlands,Europe,12,280,10,430
+CDG,MAD,France,Spain,Europe,9,210,14,1060
+FRA,AMS,Germany,Netherlands,Europe,14,360,9,370
+FRA,LHR,Germany,United Kingdom,Europe,16,390,13,655
+FRA,DXB,Germany,UAE,Europe-Middle East,26,980,18,4840
+AMS,ORD,Netherlands,USA,Transatlantic,11,510,21,6610
+LHR,JFK,United Kingdom,USA,Transatlantic,17,690,20,5540
+CDG,JFK,France,USA,Transatlantic,14,620,22,5840
+MAD,MIA,Spain,USA,Transatlantic,8,330,24,7100
+JFK,ORD,USA,USA,North America,20,740,16,1180
+ORD,LAX,USA,USA,North America,18,660,19,2800
+LAX,SFO,USA,USA,North America,13,300,11,540
+MIA,BOG,USA,Colombia,Americas,10,410,18,2440
+BOG,GRU,Colombia,Brazil,South America,7,260,17,4330
+GRU,EZE,Brazil,Argentina,South America,6,190,15,1720
+JFK,GRU,USA,Brazil,Americas,9,460,23,7660
+DXB,DOH,UAE,Qatar,Middle East,15,430,8,380
+DXB,RUH,UAE,Saudi Arabia,Middle East,12,350,9,870
+DXB,SIN,UAE,Singapore,Middle East-Asia,22,860,15,5840
+DOH,SIN,Qatar,Singapore,Middle East-Asia,14,510,14,6210
+SIN,HKG,Singapore,Hong Kong,Asia,30,1100,10,2560
+SIN,NRT,Singapore,Japan,Asia,16,620,13,5320
+HKG,NRT,Hong Kong,Japan,Asia,18,680,12,2960
+HKG,PVG,Hong Kong,China,Asia,21,900,16,1250
+PVG,ICN,China,South Korea,Asia,19,760,11,820
+ICN,NRT,South Korea,Japan,Asia,17,540,10,1260
+PVG,LAX,China,USA,Transpacific,15,700,25,10450
+NRT,LAX,Japan,USA,Transpacific,13,590,20,8810
+LAX,SIN,USA,Singapore,Transpacific,9,420,28,14110
+FRA,PVG,Germany,China,Europe-Asia,12,560,19,8870
+AMS,SIN,Netherlands,Singapore,Europe-Asia,10,470,17,10520
+LHR,DXB,United Kingdom,UAE,Europe-Middle East,13,520,16,5500
+GRU,CDG,Brazil,France,South America-Europe,7,310,21,9400
+JFK,CDG,USA,France,Transatlantic,13,590,18,5840
+
