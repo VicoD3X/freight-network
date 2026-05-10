@@ -137,9 +137,9 @@ pip install -r requirements.txt -r requirements-dev.txt
 
 Sur Windows, si `python` n'est pas disponible :
 
-```bash
+```powershell
 py -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-dev.txt
+& ./.venv/Scripts/python.exe -m pip install -r requirements.txt -r requirements-dev.txt
 ```
 
 ## Commandes
