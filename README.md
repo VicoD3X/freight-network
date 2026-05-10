@@ -10,6 +10,7 @@ Analyse exploratoire d'un réseau synthétique de fret aérien avec Python et Ne
 ![Graph Analytics](https://img.shields.io/badge/Graph%20Analytics-Centrality%20%26%20Resilience-093C5D)
 ![Pytest](https://img.shields.io/badge/Pytest-Tested-0A9EDC?logo=pytest&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Exploratory-6A8FA8)
+[![CI](https://github.com/VicoD3X/freight-network/actions/workflows/ci.yml/badge.svg)](https://github.com/VicoD3X/freight-network/actions/workflows/ci.yml)
 
 </div>
 
@@ -33,16 +34,49 @@ Le retrait de `SIN` conserve une seule composante connexe, mais réduit le rése
 
 ![Vue du réseau synthétique](reports/freight_network_overview.png)
 
-## Visualisations
+## Résultats Visuels
 
-| Graphique | Lecture |
-|---|---|
-| [`freight_network_overview.png`](reports/freight_network_overview.png) | Vue d'ensemble du graphe orienté pondéré. Les arêtes plus épaisses correspondent aux routes avec plus de volume cargo. |
-| [`freight_network_communities.png`](reports/freight_network_communities.png) | Projection visuelle des communautés détectées sur le réseau. |
-| [`top_hubs_by_cargo.png`](reports/top_hubs_by_cargo.png) | Classement des hubs par degré pondéré avec `cargo_tons`. |
-| [`top_routes_by_cargo.png`](reports/top_routes_by_cargo.png) | Routes synthétiques avec le plus fort volume cargo. |
-| [`centrality_comparison.png`](reports/centrality_comparison.png) | Comparaison entre betweenness centrality et PageRank pondéré. |
-| [`hub_resilience_impact.png`](reports/hub_resilience_impact.png) | Impact avant/après du retrait du hub le plus chargé. |
+Les graphes ci-dessous sont générés depuis `data/freight_routes.csv` avec :
+
+```bash
+python scripts/build_graph_report.py
+```
+
+### Vue globale du réseau
+
+Cette vue représente le réseau cargo synthétique sous forme de graphe orienté pondéré. Les aéroports sont les nœuds, les routes sont les arêtes, et l'épaisseur des routes augmente avec le volume `cargo_tons`.
+
+![Vue du réseau synthétique](reports/freight_network_overview.png)
+
+### Communautés du réseau
+
+Cette visualisation projette le réseau en non orienté pour identifier des groupes d'aéroports plus fortement reliés entre eux. Elle aide à lire la structure régionale du réseau fictif.
+
+![Communautés du réseau](reports/freight_network_communities.png)
+
+### Hubs par volume cargo
+
+Ce graphique classe les aéroports selon leur degré pondéré par volume cargo. Il met en avant les hubs qui concentrent le plus de flux dans ce jeu synthétique.
+
+![Top hubs par volume cargo](reports/top_hubs_by_cargo.png)
+
+### Routes les plus chargées
+
+Ce graphique isole les routes cargo les plus importantes en volume. Il permet d'identifier rapidement les corridors structurants du réseau.
+
+![Routes les plus chargées](reports/top_routes_by_cargo.png)
+
+### Centralités comparées
+
+Cette vue compare deux rôles différents : les nœuds avec une forte centralité d'intermédiarité, qui servent de ponts, et les nœuds avec un PageRank pondéré élevé, qui reçoivent ou redistribuent beaucoup de flux.
+
+![Comparaison des centralités](reports/centrality_comparison.png)
+
+### Résilience par retrait de hub
+
+Cette analyse retire le hub le plus chargé et compare la connectivité avant/après. L'objectif n'est pas de simuler une situation réelle, mais de montrer comment un graphe permet de tester simplement une hypothèse de vulnérabilité.
+
+![Impact du retrait d'un hub](reports/hub_resilience_impact.png)
 
 ## Données
 
