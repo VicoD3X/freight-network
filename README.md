@@ -1,17 +1,37 @@
+<div align="center">
+
 # Freight Network
 
 Analyse exploratoire d'un réseau synthétique de fret aérien avec Python et NetworkX.
 
-## Objectif
+![Python](https://img.shields.io/badge/Python-Data%20Science-3776AB?logo=python&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-Graph%20Analysis-234B6D)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Frames-150458?logo=pandas&logoColor=white)
+![Graph Analytics](https://img.shields.io/badge/Graph%20Analytics-Centrality%20%26%20Resilience-093C5D)
+![Pytest](https://img.shields.io/badge/Pytest-Tested-0A9EDC?logo=pytest&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Exploratory-6A8FA8)
 
-Ce projet modélise un réseau de fret aérien sous forme de graphe orienté pondéré. Les aéroports sont représentés comme des nœuds, les routes cargo comme des arêtes, et les volumes de fret comme poids.
+</div>
 
-L'objectif est d'identifier :
+## Présentation
 
-- les hubs les plus importants ;
-- les routes les plus structurantes ;
-- les aéroports jouant un rôle de pont ;
-- l'impact simple de la suppression d'un hub sur la connectivité du réseau.
+Ce projet modélise un réseau fictif de fret aérien sous forme de graphe orienté pondéré. Les aéroports sont représentés comme des nœuds, les routes cargo comme des arêtes, et les volumes de fret comme poids.
+
+L'objectif est simple : transformer un problème logistique en objet graphe, calculer des métriques interprétables, puis produire une synthèse exploitable sans utiliser de données sensibles.
+
+## Résultat Rapide
+
+Le dataset synthétique contient :
+
+- 21 aéroports ;
+- 35 routes cargo ;
+- 1 composante connexe principale ;
+- un top hub par volume pondéré : `SIN` ;
+- une analyse de résilience par retrait du hub `SIN`.
+
+Le retrait de `SIN` conserve une seule composante connexe, mais réduit le réseau de 21 à 20 nœuds et de 35 à 29 routes. Dans ce jeu synthétique, `SIN` concentre un volume important sans fragmenter totalement le réseau.
+
+![Vue du réseau synthétique](reports/freight_network_overview.png)
 
 ## Données
 
@@ -29,14 +49,6 @@ Colonnes principales :
 
 Les données sont synthétiques et ne représentent pas des flux réels de fret aérien. Elles sont utilisées uniquement pour démontrer une démarche d'analyse de graphes.
 
-## Stack
-
-- Python
-- pandas
-- NetworkX
-- matplotlib
-- pytest
-
 ## Méthode
 
 1. Chargement des routes cargo.
@@ -53,17 +65,39 @@ Les données sont synthétiques et ne représentent pas des flux réels de fret 
 - in-degree et out-degree ;
 - degré pondéré par `cargo_tons` ;
 - betweenness centrality ;
-- PageRank pondéré ;
+- PageRank pondéré sans dépendance SciPy ;
 - routes les plus chargées ;
 - taille des composantes avant et après retrait d'un hub.
 
-## Commandes
+## Structure
 
-Installer les dépendances :
+```text
+.
+|-- data/                  # Dataset synthétique
+|-- reports/               # Rapports générés et visualisation
+|-- scripts/               # Script de génération du rapport
+|-- src/freight_network/   # Code Python réutilisable
+|-- tests/                 # Tests unitaires légers
+|-- requirements.txt
+|-- requirements-dev.txt
+`-- README.md
+```
+
+## Installation
 
 ```bash
+python -m venv .venv
 pip install -r requirements.txt -r requirements-dev.txt
 ```
+
+Sur Windows, si `python` n'est pas disponible :
+
+```bash
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-dev.txt
+```
+
+## Commandes
 
 Générer le rapport :
 
@@ -74,29 +108,35 @@ python scripts/build_graph_report.py
 Lancer les tests :
 
 ```bash
-pytest
+pytest -q
 ```
 
-## Résultats Générés
+Lancer le lint :
 
-La commande principale génère :
+```bash
+ruff check src scripts tests
+```
 
-- `reports/freight_network_report.json`
-- `reports/freight_network_report.md`
-- `reports/freight_network_overview.png`
+## Rapports
 
-Ces fichiers sont régénérables et ne sont pas versionnés par défaut.
+Les sorties versionnées permettent de lire le résultat sans exécuter le projet :
+
+- [`reports/freight_network_report.md`](reports/freight_network_report.md)
+- [`reports/freight_network_report.json`](reports/freight_network_report.json)
+- [`reports/freight_network_overview.png`](reports/freight_network_overview.png)
 
 ## Limites
 
 - Données synthétiques.
 - Pas de données temps réel.
 - Pas de tracking opérationnel.
+- Pas de données sensibles.
 - Pas de modélisation de capacité avion.
 - Pas d'optimisation de routes.
 - Analyse exploratoire uniquement.
 
 ## Positionnement
 
-Ce projet sert de première base pratique sur NetworkX. Il montre comment transformer un problème concret en graphe, calculer des métriques pertinentes, interpréter les résultats et documenter les limites sans utiliser de données sensibles.
+Ce projet est une première base pratique sur NetworkX. Il montre comment construire un graphe depuis des données tabulaires, calculer des métriques pertinentes, interpréter les résultats et documenter les limites.
 
+Il complète des projets plus orientés qualité de données, SQL, Spark, NLP et séries temporelles en ajoutant une brique graph analytics simple et testable.

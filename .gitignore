@@ -3,9 +3,3 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 *.pyc
-
-reports/*.png
-reports/*.json
-reports/*.md
-!reports/.gitkeep
-!reports/README.md

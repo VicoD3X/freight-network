@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "project": "Freight Network",
+    "dataset": "synthetic_air_cargo_routes",
+    "disclaimer": "Synthetic data only. The dataset does not represent real air cargo flows.",
+    "route_rows": 35
+  },
+  "graph_summary": {
+    "nodes": 21,
+    "edges": 35,
+    "is_weakly_connected": true,
+    "connected_components": 1
+  },
+  "top_airports_by_cargo": [
+    {
+      "airport": "SIN",
+      "degree_centrality": 0.30000000000000004,
+      "in_degree": 4,
+      "out_degree": 2,
+      "weighted_degree_cargo_tons": 3980.0,
+      "betweenness_centrality": 0.10789473684210527,
+      "pagerank": 0.1222927447352412
+    },
+    {
+      "airport": "DXB",
+      "degree_centrality": 0.25,
+      "in_degree": 2,
+      "out_degree": 3,
+      "weighted_degree_cargo_tons": 3140.0,
+      "betweenness_centrality": 0.060526315789473685,
+      "pagerank": 0.025103473308469876
+    },
+    {
+      "airport": "JFK",
+      "degree_centrality": 0.25,
+      "in_degree": 2,
+      "out_degree": 3,
+      "weighted_degree_cargo_tons": 3100.0,
+      "betweenness_centrality": 0.08947368421052632,
+      "pagerank": 0.03472100318269852
+    },
+    {
+      "airport": "PVG",
+      "degree_centrality": 0.2,
+      "in_degree": 2,
+      "out_degree": 2,
+      "weighted_degree_cargo_tons": 2920.0,
+      "betweenness_centrality": 0.06842105263157895,
+      "pagerank": 0.053990072946146134
+    },
+    {
+      "airport": "FRA",
+      "degree_centrality": 0.25,
+      "in_degree": 1,
+      "out_degree": 4,
+      "weighted_degree_cargo_tons": 2710.0,
+      "betweenness_centrality": 0.11052631578947368,
+      "pagerank": 0.02238975681892527
+    },
+    {
+      "airport": "HKG",
+      "degree_centrality": 0.15000000000000002,
+      "in_degree": 1,
+      "out_degree": 2,
+      "weighted_degree_cargo_tons": 2680.0,
+      "betweenness_centrality": 0.04473684210526316,
+      "pagerank": 0.07803457137655734
+    },
+    {
+      "airport": "LAX",
+      "degree_centrality": 0.25,
+      "in_degree": 3,
+      "out_degree": 2,
+      "weighted_degree_cargo_tons": 2670.0,
+      "betweenness_centrality": 0.08421052631578947,
+      "pagerank": 0.15347970632083713
+    },
+    {
+      "airport": "CDG",
+      "degree_centrality": 0.30000000000000004,
+      "in_degree": 2,
+      "out_degree": 4,
+      "weighted_degree_cargo_tons": 2430.0,
+      "betweenness_centrality": 0.23157894736842105,
+      "pagerank": 0.046436476987412115
+    },
+    {
+      "airport": "NRT",
+      "degree_centrality": 0.2,
+      "in_degree": 3,
+      "out_degree": 1,
+      "weighted_degree_cargo_tons": 2430.0,
+      "betweenness_centrality": 0.02894736842105263,
+      "pagerank": 0.10769695480238582
+    },
+    {
+      "airport": "ORD",
+      "degree_centrality": 0.15000000000000002,
+      "in_degree": 2,
+      "out_degree": 1,
+      "weighted_degree_cargo_tons": 1910.0,
+      "betweenness_centrality": 0.04736842105263158,
+      "pagerank": 0.03338514991786664
+    }
+  ],
+  "top_routes_by_cargo": [
+    {
+      "origin": "SIN",
+      "destination": "HKG",
+      "cargo_tons": 1100.0,
+      "flights_per_week": 30.0,
+      "avg_delay_minutes": 10.0,
+      "region": "Asia"
+    },
+    {
+      "origin": "FRA",
+      "destination": "DXB",
+      "cargo_tons": 980.0,
+      "flights_per_week": 26.0,
+      "avg_delay_minutes": 18.0,
+      "region": "Europe-Middle East"
+    },
+    {
+      "origin": "HKG",
+      "destination": "PVG",
+      "cargo_tons": 900.0,
+      "flights_per_week": 21.0,
+      "avg_delay_minutes": 16.0,
+      "region": "Asia"
+    },
+    {
+      "origin": "DXB",
+      "destination": "SIN",
+      "cargo_tons": 860.0,
+      "flights_per_week": 22.0,
+      "avg_delay_minutes": 15.0,
+      "region": "Middle East-Asia"
+    },
+    {
+      "origin": "PVG",
+      "destination": "ICN",
+      "cargo_tons": 760.0,
+      "flights_per_week": 19.0,
+      "avg_delay_minutes": 11.0,
+      "region": "Asia"
+    },
+    {
+      "origin": "JFK",
+      "destination": "ORD",
+      "cargo_tons": 740.0,
+      "flights_per_week": 20.0,
+      "avg_delay_minutes": 16.0,
+      "region": "North America"
+    },
+    {
+      "origin": "PVG",
+      "destination": "LAX",
+      "cargo_tons": 700.0,
+      "flights_per_week": 15.0,
+      "avg_delay_minutes": 25.0,
+      "region": "Transpacific"
+    },
+    {
+      "origin": "LHR",
+      "destination": "JFK",
+      "cargo_tons": 690.0,
+      "flights_per_week": 17.0,
+      "avg_delay_minutes": 20.0,
+      "region": "Transatlantic"
+    },
+    {
+      "origin": "HKG",
+      "destination": "NRT",
+      "cargo_tons": 680.0,
+      "flights_per_week": 18.0,
+      "avg_delay_minutes": 12.0,
+      "region": "Asia"
+    },
+    {
+      "origin": "ORD",
+      "destination": "LAX",
+      "cargo_tons": 660.0,
+      "flights_per_week": 18.0,
+      "avg_delay_minutes": 19.0,
+      "region": "North America"
+    }
+  ],
+  "communities": [
+    {
+      "airport": "HKG",
+      "community": 1
+    },
+    {
+      "airport": "ICN",
+      "community": 1
+    },
+    {
+      "airport": "LAX",
+      "community": 1
+    },
+    {
+      "airport": "NRT",
+      "community": 1
+    },
+    {
+      "airport": "PVG",
+      "community": 1
+    },
+    {
+      "airport": "SFO",
+      "community": 1
+    },
+    {
+      "airport": "SIN",
+      "community": 1
+    },
+    {
+      "airport": "AMS",
+      "community": 2
+    },
+    {
+      "airport": "CDG",
+      "community": 2
+    },
+    {
+      "airport": "EZE",
+      "community": 2
+    },
+    {
+      "airport": "GRU",
+      "community": 2
+    },
+    {
+      "airport": "JFK",
+      "community": 2
+    },
+    {
+      "airport": "ORD",
+      "community": 2
+    },
+    {
+      "airport": "DOH",
+      "community": 3
+    },
+    {
+      "airport": "DXB",
+      "community": 3
+    },
+    {
+      "airport": "FRA",
+      "community": 3
+    },
+    {
+      "airport": "LHR",
+      "community": 3
+    },
+    {
+      "airport": "RUH",
+      "community": 3
+    },
+    {
+      "airport": "BOG",
+      "community": 4
+    },
+    {
+      "airport": "MAD",
+      "community": 4
+    },
+    {
+      "airport": "MIA",
+      "community": 4
+    }
+  ],
+  "resilience": {
+    "removed_hub": "SIN",
+    "components_before": 1,
+    "components_after": 1,
+    "largest_component_before": 21,
+    "largest_component_after": 20,
+    "nodes_before": 21,
+    "nodes_after": 20,
+    "edges_before": 35,
+    "edges_after": 29
+  },
+  "limitations": [
+    "Données synthétiques.",
+    "Pas de données temporelles réelles.",
+    "Pas de modélisation de capacité avion.",
+    "Pas d'optimisation de routes.",
+    "Analyse exploratoire uniquement."
+  ]
+}
