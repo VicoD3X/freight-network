@@ -33,6 +33,17 @@ Le retrait de `SIN` conserve une seule composante connexe, mais réduit le rése
 
 ![Vue du réseau synthétique](reports/freight_network_overview.png)
 
+## Visualisations
+
+| Graphique | Lecture |
+|---|---|
+| [`freight_network_overview.png`](reports/freight_network_overview.png) | Vue d'ensemble du graphe orienté pondéré. Les arêtes plus épaisses correspondent aux routes avec plus de volume cargo. |
+| [`freight_network_communities.png`](reports/freight_network_communities.png) | Projection visuelle des communautés détectées sur le réseau. |
+| [`top_hubs_by_cargo.png`](reports/top_hubs_by_cargo.png) | Classement des hubs par degré pondéré avec `cargo_tons`. |
+| [`top_routes_by_cargo.png`](reports/top_routes_by_cargo.png) | Routes synthétiques avec le plus fort volume cargo. |
+| [`centrality_comparison.png`](reports/centrality_comparison.png) | Comparaison entre betweenness centrality et PageRank pondéré. |
+| [`hub_resilience_impact.png`](reports/hub_resilience_impact.png) | Impact avant/après du retrait du hub le plus chargé. |
+
 ## Données
 
 Le fichier `data/freight_routes.csv` contient un petit réseau synthétique de routes cargo.
@@ -124,6 +135,11 @@ Les sorties versionnées permettent de lire le résultat sans exécuter le proje
 - [`reports/freight_network_report.md`](reports/freight_network_report.md)
 - [`reports/freight_network_report.json`](reports/freight_network_report.json)
 - [`reports/freight_network_overview.png`](reports/freight_network_overview.png)
+- [`reports/freight_network_communities.png`](reports/freight_network_communities.png)
+- [`reports/top_hubs_by_cargo.png`](reports/top_hubs_by_cargo.png)
+- [`reports/top_routes_by_cargo.png`](reports/top_routes_by_cargo.png)
+- [`reports/centrality_comparison.png`](reports/centrality_comparison.png)
+- [`reports/hub_resilience_impact.png`](reports/hub_resilience_impact.png)
 
 ## Limites
 
